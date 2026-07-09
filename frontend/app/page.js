@@ -7,7 +7,9 @@ import PreviewTable from "../components/PreviewTable";
 import ResultsView from "../components/ResultsView";
 import ThemeToggle from "../components/ThemeToggle";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
+// Trailing slashes are stripped so a value like "https://api.example.com/"
+// can't produce a broken "//api/import" request path.
+const API_URL = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000").replace(/\/+$/, "");
 
 // idle → preview → processing → results (or error)
 export default function Home() {
