@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env
+.env.local
+*.log
+.DS_Store
+
+# personal study/interview notes — not part of the submission
+PROJECT-GUIDE.html

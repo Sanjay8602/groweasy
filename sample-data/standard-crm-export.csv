@@ -1,0 +1,5 @@
+created_at,name,email,country_code,mobile,company,city,state,country,lead_owner,status,notes,source,possession,description
+2026-05-13 14:20:48,John Doe,john.doe@example.com,+91,9876543210,GrowEasy,Mumbai,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Client is asking to reschedule demo,leads_on_demand,,
+2026-05-14 09:12:03,Priya Sharma,priya.sharma@gmail.com,+91,9812345678,,Bengaluru,Karnataka,India,agent1@groweasy.ai,DID_NOT_CONNECT,Phone switched off; try evening,meridian_tower,6 months,Interested in 2BHK
+2026-05-14 16:45:20,Rahul Verma,,+91,9900112233,Verma Traders,Pune,Maharashtra,India,agent2@groweasy.ai,SALE_DONE,Booked unit A-1204,eden_park,Ready to move,Paid booking amount
+2026-05-15 11:05:00,,,,,,,,,agent1@groweasy.ai,BAD_LEAD,No contact info captured,leads_on_demand,,Form submitted empty

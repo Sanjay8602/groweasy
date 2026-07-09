@@ -1,0 +1,5 @@
+id,created_time,ad_name,campaign_name,form_name,full_name,email,phone_number,city,ques_when_are_you_planning_to_buy,platform
+l:2481,2026-06-01T10:15:32+05:30,AD_2BHK_Offer,Meridian Tower June Push,meridian_lead_form,Ankit Gupta,ankit.g@yahoo.com,+919876501234,Hyderabad,Within 3 months,fb
+l:2482,2026-06-01T11:02:10+05:30,AD_3BHK_Lux,Meridian Tower June Push,meridian_lead_form,Sneha Rao,sneha.rao@outlook.com  sneha.alt@gmail.com,919812340987,Hyderabad,6 months,ig
+l:2483,2026-06-02T08:44:51+05:30,AD_Plot_Sarjapur,Sarjapur Plots Q2,sarjapur_form,Mohammed Irfan,irfan.md@gmail.com,+91 98111 22334,Bengaluru,Just exploring,fb
+l:2484,2026-06-02T09:30:05+05:30,AD_Plot_Sarjapur,Sarjapur Plots Q2,sarjapur_form,Kavya N,,,Bengaluru,Within a year,fb
